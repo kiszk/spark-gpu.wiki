@@ -16,5 +16,6 @@ This is a page to describe how to build Spark Array-Based RDD version.
     $ ./testcore.sh  // smaller test sets
     $ ./testdev.sh   // largerr test sets
 
-## How to build a distribution (under debugging)
+## How to build a distribution
     $ ./make_distribution.sh -Dscala-2.11
+    $ cd gpudev/util && ./embedjcudalib.sh && cd ../..
