@@ -9,5 +9,6 @@ Current version several limitations
 * support a new column format for map and reduce functions
 * support primitive scalar type in RDD
 
-[How to build](http://github.com/SparkTC/spark-gpu/wiki/How To Build)
-[How to run](http://github.com/SparkTC/spark-gpu/wiki/How To Run)
+
+#### [How to build](http://github.com/SparkTC/spark-gpu/wiki/How To Build)
+#### [How to run](http://github.com/SparkTC/spark-gpu/wiki/How To Run)
