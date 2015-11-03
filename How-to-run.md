@@ -6,4 +6,4 @@ You can also run Spark interactively through a modified version of the Scala she
 
     ./bin/spark-shell --master local[2]
 
-This is mostly equal to the original Spark steps at [here](http://spark.apache.org/docs/latest/).
+This is mostly equal to the original Spark steps at [here](http://spark.apache.org/docs/latest/). The most of descriptions of this page are borrowed from [here](http://spark.apache.org/docs/latest/) to show small size of differences to execute Spark programs.
