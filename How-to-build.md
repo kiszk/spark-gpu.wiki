@@ -3,11 +3,14 @@
 This is a page to describe how to build Spark Array-Based RDD version.
 
 ## How to build
+    $ git clone git@github.com:kiszk/spark-gpu.git
     $ git clone git@github.com:MysterionRise/mavenized-jcuda.git
     $ edit mavenized-jcuda/pom.xml
       <jcuda.version>0.7.0a</jcuda.version>  // set CUDA version (e.g. 0.7.0a, 0.7.5, ...)
     $ cd mavenized-jcuda && mvn install && cd ..
-    $ git clone git@github.com:kiszk/spark-gpu.git
+    // if you use ppc64le platform, could you please apply the following workround to nailgun
+      $ edit spark-gpu/build/zinc*/bin/nailgun
+        add '*ppc*)  platform="unknown" ;;' after '*darwin*) platform="darwin32" ;;'
     $ cd spark-gpu && git checkout dev && cd gpudev/util
     $ export JAVA_HOME=<YOUR JAVA HOME>  // e.g. JAVA_HOME=/usr/lib/jvm/java-8-openjdk-ppc64el
     $ ./compile.sh clean package install
