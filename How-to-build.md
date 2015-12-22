@@ -31,6 +31,7 @@ This is a page to describe how to build Spark version of column-based RDD in arr
       $ cp zinc/src/universal/bin/nailgun spark-gpu/build/zinc-0.3.5.3/bin
       $ mkdir -p spark-gpu/build/zinc-0.3.5.3/bin/ng/linuxppc64le
       $ cp zinc/src/universal/bin/ng/linuxppc64le/ng spark-gpu/build/zinc-0.3.5.3/bin/ng/linuxppc64le
+      $ cd spark-gpu/gpudev/util
       $ ./compile.sh clean package install  
 
 ## How to run test suites
