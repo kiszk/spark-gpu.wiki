@@ -1,6 +1,6 @@
 # Welcome to the spark-gpu wiki!
 
-This is a prototype of Apache Spark to effectively store data as a column format in RDD. The motivation is to accelerate Spark workloads by using GPU and SIMD in Apache Spark 
+This is a prototype of Apache Spark to effectively store partition data in a column-based RDD in an array format. The motivation is to accelerate Spark workloads by using GPU and SIMD in Apache Spark 
 Original Apache Spark keeps data as Scala sequence for each row on Java heap. This prototype keeps data as a contiguous array for each column on off-heap.
 
 Current version several limitations
