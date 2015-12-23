@@ -41,4 +41,5 @@ This is a page to describe how to build Spark version of column-based RDD in arr
     $ ./testcore.sh  // larger test sets
 
 ## How to build a distribution
+    $ export MAVEN_OPTS="-Xmx3g"
     $ ./make_distribution.sh -Dscala-2.11 -Phadoop2.4 -Pyarn && cd gpudev/util && ./embedjcudalib.sh && cd ../..
