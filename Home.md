@@ -3,12 +3,17 @@
 This is a prototype of Apache Spark to effectively store partition data in a column-based RDD in an array format. The motivation is to accelerate Spark workloads by using GPU and SIMD in Apache Spark 
 Original Apache Spark keeps data as Scala sequence for each row on Java heap. This prototype keeps data as a contiguous array for each column on off-heap.
 
-Current version several limitations
+Current version has several limitations
 * support only x86_64 and ppc64le
-* Support only NVIDIA GPU with CUDA (we confirmed with CUDA 7.0a)
+ * support OpenJDK and IBM JDK
+* Support only NVIDIA GPU with CUDA (we confirmed with CUDA 7.0)
+ * support CUDA 6.0, 7.0, and 7.5
 * support scalar variables in primitive scalar types and an primitive array in RDD
 * support a new column format for map and reduce functions
 
+Future plan
+* Generate GPU and SIMD code from a Spark application program
+ * Now, a programmer has to provide CUDA function for GPU kernels in Spark functions
 
 #### [How to build](http://github.com/SparkTC/spark-gpu/wiki/How To Build)
 #### [How to run](http://github.com/SparkTC/spark-gpu/wiki/How To Run)
