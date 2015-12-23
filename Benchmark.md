@@ -40,6 +40,7 @@ Configurations:
     spark.history.ui.port   18080
 
 How to run:
+
     non-GPU version
     $ MASTER='local[128]' bin/run-example SparkLR 16 1000000 400 5
     GPU version
