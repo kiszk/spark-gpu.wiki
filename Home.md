@@ -5,10 +5,11 @@ Original Apache Spark keeps data as Scala sequence for each row on Java heap. Th
 
 Current version several limitations
 * support only x86_64 and ppc64le
-* require NVIDIA CUDA
-* support a new column format for map and reduce functions
+* Support only NVIDIA GPU with CUDA (we confirmed with CUDA 7.0a)
 * support scalar variables in primitive scalar types and an primitive array in RDD
+* support a new column format for map and reduce functions
 
 
 #### [How to build](http://github.com/SparkTC/spark-gpu/wiki/How To Build)
 #### [How to run](http://github.com/SparkTC/spark-gpu/wiki/How To Run)
+#### [Benchmark](http://github.com/SparkTC/spark-gpu/wiki/Benchmark)
