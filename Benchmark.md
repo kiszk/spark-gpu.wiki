@@ -6,7 +6,7 @@ We achieved 3.15x performance improvement of the logistic regression on a x86_64
 
 [Spark code for non-GPU version](https://github.com/kiszk/spark-gpu/blob/dev/examples/src/main/scala/org/apache/spark/examples/SparkLR.scala)
 
-[Spark code for GPU version](https://github.com/kiszk/spark-gpu/blob/dev/examples/src/main/scala/org/apache/spark/examples/SparkGPULR.scala)
+[Spark code for GPU version](https://github.com/kiszk/spark-gpu/blob/dev/examples/src/main/scala/org/apache/spark/examples/SparkGPULR.scala),
 [CUDA code](https://github.com/kiszk/spark-gpu/blob/dev/examples/src/main/resources/SparkGPUExamples.cu)
 
 ### Program parameters:
