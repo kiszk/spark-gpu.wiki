@@ -7,7 +7,7 @@ Current version has several limitations
 * support only x86_64 and ppc64le
  * support OpenJDK and IBM JDK
 * Support only NVIDIA GPU with CUDA (we confirmed with CUDA 7.0)
- * support CUDA 6.0, 7.0, and 7.5
+ * support CUDA 7.0 and 7.5 (should work with CUDA 6.0 and 6.5)
 * support scalar variables in primitive scalar types and an primitive array in RDD
 * support a new column format for map and reduce functions
 
