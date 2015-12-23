@@ -7,7 +7,7 @@ Current version several limitations
 * support only x86_64 and ppc64le
 * require NVIDIA CUDA
 * support a new column format for map and reduce functions
-* support primitive scalar type in RDD
+* support scalar variables in primitive scalar types and an primitive array in RDD
 
 
 #### [How to build](http://github.com/SparkTC/spark-gpu/wiki/How To Build)
