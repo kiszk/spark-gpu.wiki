@@ -1,6 +1,6 @@
 To show the efficiency of our column-based RDD, we measure performance with/without GPU by running a simple logistic regression program that uses `map()` and `reduce()`.
 
-We achieved 3.15x performance improvement of the logistic regression on a x86_64 box with one NVIDIA K40 card over without the GPU card. We still have rooms to improve performance (e.g. eliminate data copy between `map()` and `reduce()`)
+We achieved **3.15x performance improvement** of logistic regression (SparkGPULR) in examples on a 16-thread IvyBridge box with an NVIDIA K40 GPU card over that with no GPU card. We still have rooms to improve performance (e.g. eliminate data copy between `map()` and `reduce()`)
 
 ### Benchmark source files:
 
