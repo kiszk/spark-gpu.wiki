@@ -3,6 +3,8 @@
 This is a prototype of Apache Spark to effectively store partition data in a column-based RDD in an array format. The motivation is to accelerate Spark workloads by using GPU and SIMD in Apache Spark 
 Original Apache Spark keeps data as Scala sequence for each row on Java heap. This prototype keeps data as a contiguous array for each column on off-heap.
 
+You can see our current performance improvement (more than 3x) at [benchmark section](http://github.com/kiszk/spark-gpu/wiki/Benchmark).
+
 Current version has several limitations
 * support only x86_64 and ppc64le
  * support OpenJDK and IBM JDK
@@ -17,5 +19,5 @@ Future plan
 
 #### [Downloads](http://github.com/kiszk/spark-gpu/wiki/Downloads)
 #### [How to build](http://github.com/kiszk/spark-gpu/wiki/How To Build)
-#### [How to run](http://github.com/kiszk/spark-gpu/wiki/How To Run)
+#### [How to run (local or EC2)](https://github.com/kiszk/spark-gpu/wiki/How-to-run-(local-or-AWS-EC2))
 #### [Benchmark](http://github.com/kiszk/spark-gpu/wiki/Benchmark)
