@@ -17,7 +17,6 @@ Future plan
 * Generate GPU and SIMD code from a Spark application program
  * Now, a programmer has to provide CUDA function for GPU kernels in Spark functions
 
+Please visit other pages from the menu in the right-hand side
 #### [Downloads](http://github.com/kiszk/spark-gpu/wiki/Downloads)
-#### [How to build](http://github.com/kiszk/spark-gpu/wiki/How To Build)
 #### [How to run (local or EC2)](https://github.com/kiszk/spark-gpu/wiki/How-to-run-(local-or-AWS-EC2))
-#### [Benchmark](http://github.com/kiszk/spark-gpu/wiki/Benchmark)
