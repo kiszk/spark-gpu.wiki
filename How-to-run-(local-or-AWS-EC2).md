@@ -1,8 +1,9 @@
 ### Local
-Our Spark implementation comes with one sample program for now. Scala example is in the examples/src/main directory. To run the Scala sample program, use bin/run-example <class> [params] in the top-level Spark directory. (Behind the scenes, this invokes the more general spark-submit script for launching applications). For example,
+Our Spark implementation comes with two sample programs for now. Scala example is in the examples/src/main directory. To run the Scala sample program, use bin/run-example <class> [params] in the top-level `spark-gpu` directory in the release of our Spark [you downloaded](https://github.com/kiszk/spark-gpu/wiki/Downloads). (Behind the scenes, this invokes the more general spark-submit script for launching applications). For example,
 
     ./bin/run-example SparkGPUPi 10
-    MASTER='local[2]' ./bin/run-example SparkGPULR 16 1600 100 5
+    
+    MASTER='local[2]' ./bin/run-example SparkGPULR 8 3200 32 5
 
 You can also run Spark interactively through a modified version of the Scala shell. This is a great way to learn the framework.
 
