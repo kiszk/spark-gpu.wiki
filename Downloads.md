@@ -6,5 +6,5 @@ If you are interested in looking at under-development code or contributing to th
 
 ```
 # Master development branch
-git clone git://github.com/kiszk/spark-gpu.git
+git clone http://github.com/kiszk/spark-gpu.git
 ```
