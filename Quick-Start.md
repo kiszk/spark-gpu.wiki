@@ -1,5 +1,3 @@
-### QUICK START
-
 Assumption: x86_64 or ppc64le linux installed CUDA 7.0 or newer
 
 #### Install Spark-gpu
