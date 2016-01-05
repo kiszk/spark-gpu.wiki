@@ -7,7 +7,7 @@ You can see our current performance improvement (**more than 3x**) at [benchmark
 
 ***
 
-You can run our prototype in your box with NVIDIA GPU card or run AWS EC2 by following the procedure described [here](https://github.com/kiszk/spark-gpu/wiki/How-to-run-(local-or-AWS-EC2))
+You can [run our prototype](https://github.com/kiszk/spark-gpu/wiki/Quick-Start) in your box with NVIDIA GPU card or run AWS EC2 by following the procedure described [here](https://github.com/kiszk/spark-gpu/wiki/How-to-run-(local-or-AWS-EC2))
 
 
 You can download pre-build binary from (http://github.com/kiszk/spark-gpu/wiki/Downloads). 
