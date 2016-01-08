@@ -45,8 +45,8 @@ We achieved **3.15x performance improvement** of logistic regression (SparkGPULR
 ### How to run:
 
     non-GPU version
-    $ MASTER='local[128]' bin/run-example SparkLR 16 1000000 400 5
+    $ MASTER='local[8]' bin/run-example SparkLR 128 1000000 400 5
     GPU version
-    $ MASTER='local[8]'   bin/run-example SparkGPULR 16 1000000 400 5
+    $ MASTER='local[8]' bin/run-example SparkGPULR 16 1000000 400 5
 
     
