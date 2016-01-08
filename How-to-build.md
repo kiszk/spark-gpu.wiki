@@ -19,7 +19,6 @@ This is a page to describe how to build Spark version of column-based RDD in arr
     $ cd ~/Spark
     $ git clone git@github.com:kiszk/spark-gpu.git
     $ git clone git@github.com:MysterionRise/mavenized-jcuda.git
-    $ git clone git@github.com:ibmsoe/zinc.git
     $ edit mavenized-jcuda/pom.xml
       <jcuda.version>0.7.0a</jcuda.version>  // set CUDA version (e.g. 0.7.0a, 0.7.5, ...)
     $ cd mavenized-jcuda && mvn install && cd ..
@@ -28,6 +27,7 @@ This is a page to describe how to build Spark version of column-based RDD in arr
     $ gpudev/util/compile.sh clean package install
     // if you got an error for executing ng, you can enable ng for ppc64le
       $ cd ~/Spark
+      $ git clone git@github.com:ibmsoe/zinc.git
       $ cp zinc/src/universal/bin/nailgun spark-gpu/build/zinc-0.3.5.3/bin
       $ mkdir -p spark-gpu/build/zinc-0.3.5.3/bin/ng/linuxppc64le
       $ cp zinc/src/universal/bin/ng/linuxppc64le/ng spark-gpu/build/zinc-0.3.5.3/bin/ng/linuxppc64le
