@@ -43,4 +43,4 @@ This is a page to describe how to build Spark version of column-based RDD in arr
 ## How to build a distribution
     $ export MAVEN_OPTS="-Xmx3g"
     $ export JAVA_HOME=<YOUR JAVA HOME>  // e.g. JAVA_HOME=/usr/lib/jvm/java-8-openjdk-ppc64el
-    $ ./make-distribution.sh -Dscala-2.11 -Phadoop2.4 -Pyarn && gpudev/util/embedjcudalib.sh
+    $ ./make-distribution.sh -Dscala-2.11 -Phadoop-2.4 -Pyarn && gpudev/util/embedjcudalib.sh
