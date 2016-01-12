@@ -41,6 +41,12 @@ This is a page to describe how to build Spark version of column-based RDD in arr
     $ ./testcore.sh  // larger test sets
 
 ## How to build a distribution
+    $ mkdir -p ~/Spark
+    $ cd ~/Spark
+    $ git clone git@github.com:kiszk/spark-gpu.git
+    $ git clone git@github.com:MysterionRise/mavenized-jcuda.git
     $ export MAVEN_OPTS="-Xmx3g"
     $ export JAVA_HOME=<YOUR JAVA HOME>  // e.g. JAVA_HOME=/usr/lib/jvm/java-8-openjdk-ppc64el
     $ ./make-distribution.sh -Dscala-2.11 -Phadoop-2.4 -Pyarn --name spark-gpu --tgz && gpudev/util/embedjcudalib.sh
+    // if you got an error for executing ng on ppc64le, please see instruction in "How to build for ppc64le"
+
