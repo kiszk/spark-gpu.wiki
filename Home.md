@@ -1,5 +1,9 @@
 # Welcome to the spark-gpu wiki!
 
+### Go to the repository -> [**click here**](http://github.com/kiszk/spark-gpu)
+
+***
+
 This is a page for [a prototype of Apache Spark](http://github.com/kiszk/spark-gpu) to effectively store partition data in a columnar RDD in a binary format. The motivation is to accelerate Spark workloads by using GPU and SIMD in Apache Spark. 
 A RDD in [the original Apache Spark](http://spark.apache.org) keeps data as Scala sequence for each row on Java heap. This prototype keeps data as a binary representation on a off-heap, as Dataset introduced in Spark 1.6. This prototype keeps also in a columnar storage, which is suitable for GPU and SIMD.
 
