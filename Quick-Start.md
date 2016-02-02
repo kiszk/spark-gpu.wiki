@@ -4,7 +4,7 @@ Assumption: x86_64 or ppc64le linux installed CUDA 7.0 or newer
 
 ```
 $ wget https://s3.amazonaws.com/spark-gpu-public/spark-gpu-latest-bin-hadoop2.4.tgz
-$ tar xf spark-gpu-latest-bin-hadoop2.4.tgz
+$ tar xf spark-gpu-latest-bin-hadoop2.4.tgz && cd spark-gpu
 ```
 
 #### Run a sample program for GPU (Logistic regression)
