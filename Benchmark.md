@@ -19,7 +19,7 @@ We achieved **3.15x performance improvement** of logistic regression (SparkGPULR
 
 ### Configurations:
 
-    Machine: nx360 M4, 2 sockets 8-core Intel Xeon E5-2667 3.3GHz with 2 hyper threads, 256GB memory, with one NVIDIA K40m card
+    Machine: nx360 M4, 2 sockets 8-core Intel Xeon E5-2667 3.3GHz, 256GB memory, with one NVIDIA K40m card
     OS: RedHat 6.6
     CUDA: 7.0
     Java: IBM Java8  pxa6480sr2-20151023_01(SR2)
